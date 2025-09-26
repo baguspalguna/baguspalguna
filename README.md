@@ -60,7 +60,7 @@ With a background as an **Executive Officer in Banking (Risk Management, Complia
 ---
 
 ## 🔹 Let's Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/bagus-palguna-88a689158/)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/bagus-d-palguna/)  
 - 📧 [Email Me](mailto:emiliobagus.work@gmail.com)  
 
 ---
