@@ -1,8 +1,11 @@
 # 👋 Hi, I'm Bagus Dwira Palguna
 
 Welcome to my GitHub!  
-I specialize in **Data Science, Machine Learning, and Business Analytics** — transforming raw data into actionable insights and deployable solutions.  
-With a background as an **Executive Officer in Banking (Risk Management, Compliance, AML-CFT)** and a **Master of Management**, I bring both technical and business acumen to project.
+From banking to data science: after 7+ years in banking, including 6+ years in risk management, compliance, and AML-CFT, I upskilled in Data Science gaining hands-on experience with Python, SQL, machine learning, and data engineering. 
+
+I have hands-on experience designing predictive models, ETL pipelines, and dashboards to extract insights from data. 
+
+I focus on bridging finance domain expertise with practical data science skills to help businesses make smarter, informed decisions.
 
 ---
 
